@@ -1,0 +1,19 @@
+{
+  "name": "ABDUL Action",
+  "short_name": "ABDUL Action",
+  "description": "Offline-ready mobile fighting game with touch controls.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#111316",
+  "theme_color": "#111316",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
