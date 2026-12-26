@@ -510,6 +510,20 @@
 
   /* Landscape phone optimization: sleek translucent floating controls */
   @media (orientation: landscape) and (max-height: 520px) {
+    #top-utils {
+      top: auto;
+      right: auto;
+      bottom: max(8px, env(safe-area-inset-bottom));
+      left: 50%;
+      transform: translateX(-50%);
+      gap: 6px;
+    }
+    .util-btn {
+      padding: 5px 10px;
+      font-size: 11px;
+      border-radius: 9px;
+      background: rgba(17, 19, 22, 0.72);
+    }
     #touch-controls {
       position: absolute;
       left: 0;
@@ -518,14 +532,29 @@
       background: transparent;
       border-top: none;
       pointer-events: none;
-      padding: 6px max(12px, env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+      padding: 4px max(12px, env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
     }
-    .dpad, .action-pad {
+    .dpad {
+      grid-template-columns: repeat(3, 44px);
+      grid-template-rows: repeat(2, 38px);
+      gap: 5px;
       pointer-events: auto;
-      opacity: 0.78;
+      opacity: 0.72;
+    }
+    .action-pad {
+      grid-template-columns: repeat(3, 48px);
+      grid-template-rows: repeat(2, 38px);
+      gap: 5px;
+      pointer-events: auto;
+      opacity: 0.72;
     }
     .t-btn {
+      border-radius: 11px;
+      font-size: 13px;
       backdrop-filter: blur(4px);
+    }
+    .t-btn .sub {
+      font-size: 10px;
     }
   }
 </style>
