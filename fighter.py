@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-TERMUX FIGHTER - A zero-dependency terminal fighting game for Termux & Linux.
+ABDUL ACTION - A zero-dependency terminal fighting game for Termux & Linux.
 
 Runs natively in Termux with Python 3 stdlib (curses).
 Supports Player vs AI (Easy / Normal / Hard) and local 2-Player mode.
@@ -1595,12 +1595,12 @@ def center_text(win: "curses.window", y: int, text: str, attr: int = 0) -> None:
 
 
 TITLE_ART = [
-    " _____ _____ ____  __  __ _   ___  __",
-    "|_   _| ____|  _ \\|  \\/  | | | \\ \\/ /",
-    "  | | |  _| | |_) | |\\/| | | | |\\  / ",
-    "  | | | |___|  _ <| |  | | |_| |/  \\ ",
-    "  |_| |_____|_| \\_\\_|  |_|\\___//_/\\_\\",
-    "   F  I  G  H  T  E  R    A  R  E  N  A",
+    "    _    ____  ____  _   _ _     ",
+    "   / \\  | __ )|  _ \\| | | | |    ",
+    "  / _ \\ |  _ \\| | | | | | | |    ",
+    " / ___ \\| |_) | |_| | |_| | |___ ",
+    "/_/   \\_\\____/|____/ \\___/|_____|",
+    "    A  C  T  I  O  N   A R E N A ",
 ]
 
 
@@ -1621,7 +1621,7 @@ class Renderer:
         if w < MIN_TERM_COLS or h < MIN_TERM_ROWS:
             win.erase()
             cy = h // 2
-            center_text(win, cy - 2, "TERMUX FIGHTER", self.cp(CP_TITLE, bold=True))
+            center_text(win, cy - 2, "ABDUL ACTION", self.cp(CP_TITLE, bold=True))
             center_text(
                 win,
                 cy,

@@ -1,4 +1,4 @@
-# Termux Fighter
+# ABDUL Action
 
 A zero-dependency terminal fighting game built with Python 3 (`curses`), designed specifically for **Termux** on Android and standard Linux terminals.
 

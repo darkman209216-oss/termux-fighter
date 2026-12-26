@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Automated unit & rendering tests for Termux Fighter."""
+"""Automated unit & rendering tests for ABDUL Action."""
 
 from __future__ import annotations
 
@@ -244,7 +244,7 @@ class TestRenderingAndInput(unittest.TestCase):
         for h, w in ((19, 64), (24, 80), (36, 120)):
             win = MockCursesWindow(h, w)
             renderer.render_title(win, 0, fg.GameMode.VS_AI, fg.Difficulty.NORMAL, 4)
-            self.assertIn("TERMUX" if "TERMUX" in win.full_text() else "FIGHTER", win.full_text().replace(" ", ""))
+            self.assertIn("ACTION", win.full_text().replace(" ", ""))
 
             for stage_i in range(len(fg.STAGES)):
                 engine.stage_idx = stage_i
